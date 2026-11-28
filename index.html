@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stock &amp; Shop: Triple Match Grocery Puzzle Game for iPhone</title>
+<meta name="description" content="Stock & Shop is a free triple match puzzle game for iPhone. Match groceries three at a time, sort the goods, and turn Grandma's run-down corner shop into the coziest retro diner store in town.">
+<link rel="canonical" href="https://davidshang93.github.io/stock-and-shop-legal/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#af2e38">
+<!-- Safari on iPhone shows a banner that opens the App Store page. -->
+<meta name="apple-itunes-app" content="app-id=6840448058">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stock &amp; Shop">
+<meta property="og:title" content="Stock &amp; Shop: Triple Match Grocery Puzzle">
+<meta property="og:description" content="Match groceries, run Grandma's store, and take on one huge Rush Hour pile a day. Free on the App Store.">
+<meta property="og:url" content="https://davidshang93.github.io/stock-and-shop-legal/">
+<meta property="og:image" content="https://davidshang93.github.io/stock-and-shop-legal/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stock &amp; Shop: Triple Match Grocery Puzzle">
+<meta name="twitter:description" content="Match groceries, run Grandma's store, and take on one huge Rush Hour pile a day.">
+<meta name="twitter:image" content="https://davidshang93.github.io/stock-and-shop-legal/assets/og.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["VideoGame", "MobileApplication"],
+      "name": "Stock & Shop",
+      "alternateName": "Stock & Shop: Triple Match",
+      "description": "A triple match puzzle game with a grocery store to run. Match groceries three at a time, serve the regulars, upgrade and renovate Grandma's corner shop, and try the daily Rush Hour challenge.",
+      "url": "https://davidshang93.github.io/stock-and-shop-legal/",
+      "image": "https://davidshang93.github.io/stock-and-shop-legal/assets/icon-512.png",
+      "screenshot": [
+        "https://davidshang93.github.io/stock-and-shop-legal/assets/01-match.webp",
+        "https://davidshang93.github.io/stock-and-shop-legal/assets/02-store.webp",
+        "https://davidshang93.github.io/stock-and-shop-legal/assets/03-rush.webp"
+      ],
+      "operatingSystem": "iOS",
+      "applicationCategory": "GameApplication",
+      "genre": ["Puzzle", "Casual"],
+      "gamePlatform": "iPhone",
+      "playMode": "SinglePlayer",
+      "contentRating": "4+",
+      "inLanguage": "en",
+      "installUrl": "https://apps.apple.com/us/app/id6840448058",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@type": "Organization", "name": "East Coast Tech Inc.", "email": "contact@eastbigtech.com" },
+      "trailer": {
+        "@type": "VideoObject",
+        "name": "Stock & Shop gameplay trailer",
+        "description": "29 seconds of Stock & Shop: matching groceries, clearing a level, renovating and upgrading the store, and the daily Rush Hour.",
+        "thumbnailUrl": "https://davidshang93.github.io/stock-and-shop-legal/assets/trailer-poster.jpg",
+        "contentUrl": "https://davidshang93.github.io/stock-and-shop-legal/assets/trailer.mp4",
+        "uploadDate": "2026-11-28",
+        "duration": "PT29S"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is Stock & Shop free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The game is free to download and play. There are no in-app purchases. Short videos are optional: you can watch one for a free booster, or pay with coins you earn in the game." } },
+        { "@type": "Question", "name": "How do you play a triple match game?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Tap an item in the pile to drop it in your tray. Three of the same item clear from the tray. The tray holds seven, so plan your taps: clear the whole pile to win the level." } },
+        { "@type": "Question", "name": "Can I play Stock & Shop offline?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The game needs no account and no internet connection. Without a connection, boosters are paid with coins instead of videos." } },
+        { "@type": "Question", "name": "What is Rush Hour?",
+          "acceptedAnswer": { "@type": "Answer", "text": "A daily extreme challenge: one huge pile of about 170 groceries, nine layers deep, with ten minutes on the clock. It unlocks at level 6." } },
+        { "@type": "Question", "name": "Which devices does Stock & Shop run on?",
+          "acceptedAnswer": { "@type": "Answer", "text": "iPhone, on the US App Store." } }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  @font-face { font-family: Lilita; src: url(assets/lilita.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: Fredoka; font-weight: 600; src: url(assets/fredoka-600.ttf) format("truetype"); font-display: swap; }
+  :root {
+    --cherry: #c43c47; --cherry-dk: #8e1f2b; --wine: #5a1019; --teal: #1e8e96; --teal-lt: #bfe3dd;
+    --cream: #fff4dc; --butter: #ffd66b; --ink: #4a2a22; --line: #e8d9b8;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--cream); color: var(--ink); font: 17px/1.6 Fredoka, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  img, video { display: block; max-width: 100%; }
+  a { color: var(--teal); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  .display { font-family: Lilita, Fredoka, sans-serif; font-weight: 400; letter-spacing: .5px; }
+
+  /* ---- hero: the diner sign ---- */
+  .hero { position: relative; overflow: hidden; color: var(--cream);
+    background: linear-gradient(var(--cherry), var(--cherry-dk)); padding: 28px 0 0; }
+  .hero::before { content: ""; position: absolute; left: 50%; top: 30%; width: 1800px; height: 1800px; margin: -900px 0 0 -900px; border-radius: 50%;
+    background: repeating-conic-gradient(rgba(255,214,107,.10) 0 7.5deg, transparent 7.5deg 15deg);
+    -webkit-mask-image: radial-gradient(closest-side, #000 20%, transparent 95%); mask-image: radial-gradient(closest-side, #000 20%, transparent 95%); }
+  .hero .wrap { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 26px; font-size: 15px; opacity: .9; }
+  .brand img { width: 44px; height: 44px; border-radius: 11px; box-shadow: 0 0 0 2px var(--cream); }
+  .logo { width: min(520px, 100%); transform: rotate(-3deg); filter: drop-shadow(0 6px 0 rgba(0,0,0,.25)); margin: 0 0 18px -8px; }
+  h1 { margin: 0 0 14px; font-size: clamp(30px, 4.4vw, 46px); line-height: 1.08; color: #ffe9a8;
+    text-shadow: 0 3px 0 var(--wine); }
+  .lede { font-size: 19px; max-width: 520px; margin: 0 0 26px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 14px; }
+  .store-btn { display: inline-flex; align-items: center; gap: 12px; padding: 12px 22px 12px 18px; border-radius: 14px; background: #000; color: #fff;
+    text-decoration: none; box-shadow: 0 0 0 3px var(--cream), 0 8px 18px rgba(0,0,0,.3); line-height: 1.1; }
+  .store-btn svg { width: 28px; height: 28px; flex: none; }
+  .store-btn small { display: block; font-size: 12px; opacity: .85; }
+  .store-btn b { font-size: 22px; font-weight: 600; }
+  .note { font-size: 14px; opacity: .85; }
+  .phone { justify-self: center; width: min(320px, 78vw); margin-top: 6px; padding: 10px; border-radius: 46px;
+    background: linear-gradient(160deg, #fff, #c9ced6 22%, #f4f6f8 45%, #9aa3ae 72%, #e9edf1);
+    box-shadow: 0 0 0 2px rgba(60,20,20,.35), 0 26px 50px rgba(0,0,0,.45); transform: translateY(40px); }
+  .phone video { width: 100%; aspect-ratio: 886 / 1920; border-radius: 37px; background: #2a1a17; object-fit: cover; }
+  .floor { position: relative; height: 90px; margin-top: -20px;
+    background: conic-gradient(var(--cream) 25%, var(--teal-lt) 0 50%, var(--cream) 0 75%, var(--teal-lt) 0) 0 0 / 60px 60px;
+    box-shadow: inset 0 8px 0 rgba(0,0,0,.14); }
+
+  /* ---- features ---- */
+  section { padding: 72px 0; }
+  h2 { font-size: clamp(28px, 3.4vw, 38px); line-height: 1.1; margin: 0 0 12px; color: var(--cherry); }
+  .intro { max-width: 640px; margin: 0 0 40px; font-size: 18px; }
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+  .card { background: #fff; border: 2px solid var(--line); border-radius: 24px; overflow: hidden; box-shadow: 0 10px 0 -4px var(--line); }
+  .card img { width: 100%; aspect-ratio: 1290 / 2796; object-fit: cover; object-position: top; max-height: 460px; }
+  .card div { padding: 18px 20px 22px; }
+  .card h3 { margin: 0 0 6px; font-size: 22px; color: var(--teal); }
+  .card p { margin: 0; font-size: 16px; }
+
+  .rush { background: linear-gradient(var(--teal), #166e75); color: var(--cream); }
+  .rush .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: center; }
+  .rush h2 { color: #ffe9a8; text-shadow: 0 3px 0 #0c4348; }
+  .rush img { width: min(320px, 100%); border-radius: 28px; box-shadow: 0 0 0 4px var(--cream), 0 20px 40px rgba(0,0,0,.35); justify-self: center; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; }
+  .stats li { background: rgba(255,255,255,.12); border: 2px solid rgba(255,244,220,.35); border-radius: 18px; padding: 12px 18px; }
+  .stats b { display: block; font-family: Lilita, sans-serif; font-weight: 400; font-size: 30px; line-height: 1; color: var(--butter); }
+
+  .list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 32px; padding: 0; list-style: none; margin: 0; }
+  .list li { padding-left: 30px; position: relative; }
+  .list li::before { content: "★"; position: absolute; left: 0; color: var(--butter); text-shadow: 0 1px 0 var(--wine); }
+
+  .faq details { background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 14px 20px; margin-bottom: 12px; }
+  .faq summary { cursor: pointer; font-weight: 600; font-size: 18px; color: var(--ink); }
+  .faq p { margin: 10px 0 2px; }
+
+  .final { text-align: center; background: linear-gradient(var(--cherry), var(--cherry-dk)); color: var(--cream); }
+  .final img { width: 120px; height: 120px; border-radius: 28px; margin: 0 auto 18px; box-shadow: 0 0 0 4px var(--cream), 0 14px 28px rgba(0,0,0,.35); }
+  .final h2 { color: #ffe9a8; text-shadow: 0 3px 0 var(--wine); }
+  .final .cta { justify-content: center; margin-top: 20px; }
+
+  footer { padding: 30px 0 44px; font-size: 14px; color: #7a5a50; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: space-between; }
+  footer nav { display: flex; gap: 18px; }
+
+  @media (max-width: 860px) {
+    .hero .wrap, .rush .wrap { grid-template-columns: 1fr; text-align: center; }
+    .hero .wrap > div:first-child { display: flex; flex-direction: column; align-items: center; }
+    .lede { margin-left: auto; margin-right: auto; }
+    .cta, .stats { justify-content: center; }
+    .phone { transform: translateY(30px); }
+    .features { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; }
+    .list { grid-template-columns: 1fr; }
+    section { padding: 56px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="brand"><img src="assets/icon-512.png" alt="" width="44" height="44">A free puzzle game for iPhone</div>
+      <img class="logo" src="assets/logo.webp" alt="Stock &amp; Shop" width="760" height="206">
+      <h1 class="display">Triple match groceries. Run Grandma's store.</h1>
+      <p class="lede">Sort the goods three at a time, serve the regulars, and turn a run-down corner shop into the coziest retro diner store in town.</p>
+      <div class="cta">
+        <a class="store-btn" href="https://apps.apple.com/us/app/id6840448058" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm0 2v12h10V5H7zm5 13.2a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+      </div>
+      <p class="note">Free · No account · Plays offline · iPhone</p>
+    </div>
+    <div class="phone">
+      <video src="assets/trailer.mp4" poster="assets/trailer-poster.jpg" autoplay muted loop playsinline preload="metadata"
+        aria-label="Gameplay trailer: matching groceries, clearing a level, renovating the store and Rush Hour"></video>
+    </div>
+  </div>
+  <div class="floor"></div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2 class="display">A match 3D puzzle with a store to run</h2>
+      <p class="intro">Every level you clear pays for Grandma's grocery. Match, earn, upgrade, and watch the shop come back to life.</p>
+      <div class="features">
+        <article class="card">
+          <img src="assets/01-match.webp" alt="A pile of groceries on a pallet with a seven-slot tray below" width="540" height="1170" loading="lazy">
+          <div><h3 class="display">Match 3 to clear the pile</h3><p>Tap a grocery to drop it in your tray. Three of a kind clear. The tray holds seven, so think before you tap.</p></div>
+        </article>
+        <article class="card">
+          <img src="assets/02-store.webp" alt="Grandma's grocery store with produce, snacks and a checkout counter" width="540" height="1170" loading="lazy">
+          <div><h3 class="display">Run the store</h3><p>Upgrade the produce stand, snack aisle, bakery case and dairy cooler. Your store keeps earning while you are away.</p></div>
+        </article>
+        <article class="card">
+          <img src="assets/05-win.webp" alt="A level complete panel with three stars and a coin reward" width="540" height="1170" loading="lazy">
+          <div><h3 class="display">100 cozy levels</h3><p>From a gentle start to piles seven layers deep, with regulars at the counter who tip for the item they want.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="rush">
+    <div class="wrap">
+      <img src="assets/03-rush.webp" alt="The Rush Hour challenge: a huge pile of groceries and a ten-minute clock" width="540" height="1170" loading="lazy">
+      <div>
+        <h2 class="display">Rush Hour: one huge pile a day</h2>
+        <p>A new extreme challenge every day, the same for every player. Most runs fail. Can you clear it before the clock runs out?</p>
+        <ul class="stats">
+          <li><b>~170</b>groceries</li>
+          <li><b>9</b>layers deep</li>
+          <li><b>10:00</b>on the clock</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="display">Everything in the game</h2>
+      <ul class="list">
+        <li>100 triple match levels, from easy to seven layers deep</li>
+        <li>A daily Rush Hour challenge for players who like it hard</li>
+        <li>Four boosters: undo, cart, shuffle and an extra tray slot</li>
+        <li>Six store stations to upgrade, nine renovation steps</li>
+        <li>A jukebox, a gumball machine and a bed for the shop cat</li>
+        <li>Warm 1950s diner art, made for a relaxing session</li>
+        <li>Plays offline, with no account and no sign-up</li>
+        <li>Free, with optional videos you choose to watch</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="faq" style="padding-top:0">
+    <div class="wrap">
+      <h2 class="display">Questions</h2>
+      <details open><summary>Is Stock &amp; Shop free?</summary><p>Yes. The game is free to download and play, with no in-app purchases. Short videos are optional: watch one for a free booster, or pay with coins you earn in the game.</p></details>
+      <details><summary>How do you play a triple match game?</summary><p>Tap an item in the pile to drop it in your tray. Three of the same item clear from the tray. The tray holds seven, so plan your taps: clear the whole pile to win the level.</p></details>
+      <details><summary>Can I play offline?</summary><p>Yes. The game needs no account and no internet connection. Without a connection, boosters are paid with coins instead of videos.</p></details>
+      <details><summary>What is Rush Hour?</summary><p>A daily extreme challenge: one huge pile of about 170 groceries, nine layers deep, with ten minutes on the clock. It unlocks at level 6.</p></details>
+      <details><summary>Which devices does it run on?</summary><p>iPhone, on the US App Store. Need help? See <a href="support.html">support</a>.</p></details>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <img src="assets/icon-512.png" alt="Stock &amp; Shop app icon" width="120" height="120" loading="lazy">
+      <h2 class="display">Grandma's store needs a hand</h2>
+      <p>Free on the App Store for iPhone.</p>
+      <div class="cta">
+        <a class="store-btn" href="https://apps.apple.com/us/app/id6840448058" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm0 2v12h10V5H7zm5 13.2a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 East Coast Tech Inc. · <a href="mailto:contact@eastbigtech.com">contact@eastbigtech.com</a></span>
+    <nav><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://davidshang93.github.io/stock-and-shop-legal/sitemap.xml
